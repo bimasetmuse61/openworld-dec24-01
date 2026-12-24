@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover-lowtide-ledger.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "02-dead-low-route.jpg", "query": "?shot=route&seed=1" },
+  { "name": "03-high-slack.jpg", "query": "?shot=tide&seed=1" },
+  { "name": "04-post-ledger.jpg", "query": "?shot=ledger&seed=1" }
+]
